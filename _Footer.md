@@ -1,0 +1,1 @@
+<h4 align = "right">msgen | Created by Colby T. Ford, Ph.D. - The University of North Carolina at Charlotte, <a href="https://bioinformatics.uncc.edu" target="_blank">Dept. of Bioinformatics and Genomics</a><br><img align="middle" src="https://advancement.uncc.edu/sites/advancement.uncc.edu/files/media/crown.gif" alt="crown icon" width="50"></div>
